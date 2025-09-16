@@ -1,0 +1,191 @@
+sequenceDiagram
+    participant apollo_umm_Umm as apollo_umm::Umm
+    participant cml_QkdOptionsImplementer as cml::QkdOptionsImplementer
+    participant device_control_impl_Power as device::control_impl::Power
+    participant device_control_impl_Reset as device::control_impl::Reset
+    participant environment_InhalePerfmon as environment::InhalePerfmon
+    participant rcpd_Module as rcpd::Module
+    participant umm_UmmBase as umm::UmmBase
+
+    %% Thread: 472826
+    activate cml_QkdOptionsImplementer
+    cml_QkdOptionsImplementer ->> cml_QkdOptionsImplementer: cml::QkdOptionsImplementer New[0xe48ae928]
+    activate cml_QkdOptionsImplementer
+    cml_QkdOptionsImplementer ->> cml_QkdOptionsImplementer: cml::QkdOptionsImplementer _SetQkdAttributes[0xe48ae928]
+    cml_QkdOptionsImplementer -->> cml_QkdOptionsImplementer: cml::QkdOptionsImplementer _SetQkdAttributes[0xe48ae928]
+    deactivate cml_QkdOptionsImplementer
+    cml_QkdOptionsImplementer -->> cml_QkdOptionsImplementer: cml::QkdOptionsImplementer New[0xe48ae928] res: true
+    deactivate cml_QkdOptionsImplementer
+
+    %% Thread: 472616
+    Note over rcpd_Module: ASSERT: rcpd::Module opbd is blocking resets: Configuring-tm400enbq-m-slice-0
+    Note over rcpd_Module: ASSERT: rcpd::Module opbd is allowing resets
+
+    %% Thread: 472615
+    Note over environment_InhalePerfmon: ASSERT: environment::InhalePerfmon Reset Environment Inhale counters
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm （UNLIKELY AT ALL） On UMM np3 powering on thanks to mismatch_found
+    Note over device_control_impl_Reset: ASSERT: device::control_impl::Reset Release-From-Reset npb:3
+    Note over device_control_impl_Power: ASSERT: device::control_impl::Power Powering-on npb:3
+    Note over umm_UmmBase: ASSERT: umm::UmmBase Performed Power-On for （ type = npb, slot = 3, slice = 255 ）
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm （UNLIKELY AT ALL） On UMM np19 powering on thanks to mismatch_found
+    Note over device_control_impl_Reset: ASSERT: device::control_impl::Reset Release-From-Reset npb:19
+    Note over device_control_impl_Power: ASSERT: device::control_impl::Power Powering-on npb:19
+    Note over umm_UmmBase: ASSERT: umm::UmmBase Performed Power-On for （ type = npb, slot = 19, slice = 255 ）
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm Succeeded to perform the Extended-GA setting
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm Succeeded to perform the Extended-GA setting
+    Note over environment_InhalePerfmon: ASSERT: environment::InhalePerfmon Reset Environment Inhale counters
+    Note over environment_InhalePerfmon: ASSERT: environment::InhalePerfmon Reset Environment Inhale counters
+
+    %% Thread: 472556
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm （UNLIKELY AT ALL） On UMM np0 powering on thanks to mismatch_found
+    Note over device_control_impl_Reset: ASSERT: device::control_impl::Reset Release-From-Reset npb:0
+    Note over device_control_impl_Power: ASSERT: device::control_impl::Power Powering-on npb:0
+    Note over umm_UmmBase: ASSERT: umm::UmmBase Performed Power-On for （ type = npb, slot = 0, slice = 255 ）
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm （UNLIKELY AT ALL） On UMM np10 powering on thanks to mismatch_found
+    Note over device_control_impl_Reset: ASSERT: device::control_impl::Reset Release-From-Reset npb:10
+    Note over device_control_impl_Power: ASSERT: device::control_impl::Power Powering-on npb:10
+    Note over umm_UmmBase: ASSERT: umm::UmmBase Performed Power-On for （ type = npb, slot = 10, slice = 255 ）
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm （UNLIKELY AT ALL） On UMM np17 powering on thanks to mismatch_found
+    Note over device_control_impl_Reset: ASSERT: device::control_impl::Reset Release-From-Reset npb:17
+    Note over device_control_impl_Power: ASSERT: device::control_impl::Power Powering-on npb:17
+    Note over umm_UmmBase: ASSERT: umm::UmmBase Performed Power-On for （ type = npb, slot = 17, slice = 255 ）
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm Succeeded to perform the Extended-GA setting
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm Succeeded to perform the Extended-GA setting
+
+    %% Thread: 472607
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm （UNLIKELY AT ALL） On UMM np1 powering on thanks to mismatch_found
+    Note over device_control_impl_Reset: ASSERT: device::control_impl::Reset Release-From-Reset npb:1
+    Note over device_control_impl_Power: ASSERT: device::control_impl::Power Powering-on npb:1
+    Note over umm_UmmBase: ASSERT: umm::UmmBase Performed Power-On for （ type = npb, slot = 1, slice = 255 ）
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm （UNLIKELY AT ALL） On UMM np18 powering on thanks to mismatch_found
+    Note over device_control_impl_Reset: ASSERT: device::control_impl::Reset Release-From-Reset npb:18
+    Note over device_control_impl_Power: ASSERT: device::control_impl::Power Powering-on npb:18
+    Note over umm_UmmBase: ASSERT: umm::UmmBase Performed Power-On for （ type = npb, slot = 18, slice = 255 ）
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm Succeeded to perform the Extended-GA setting
+    Note over environment_InhalePerfmon: ASSERT: environment::InhalePerfmon Reset Environment Inhale counters
+    Note over environment_InhalePerfmon: ASSERT: environment::InhalePerfmon Reset Environment Inhale counters
+    Note over environment_InhalePerfmon: ASSERT: environment::InhalePerfmon Reset Environment Inhale counters
+
+    %% Thread: 472578
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm （UNLIKELY AT ALL） On UMM np2 powering on thanks to mismatch_found
+    Note over device_control_impl_Reset: ASSERT: device::control_impl::Reset Release-From-Reset npb:2
+    Note over device_control_impl_Power: ASSERT: device::control_impl::Power Powering-on npb:2
+    Note over umm_UmmBase: ASSERT: umm::UmmBase Performed Power-On for （ type = npb, slot = 2, slice = 255 ）
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm （UNLIKELY AT ALL） On UMM np12 powering on thanks to mismatch_found
+    Note over device_control_impl_Reset: ASSERT: device::control_impl::Reset Release-From-Reset npb:12
+    Note over device_control_impl_Power: ASSERT: device::control_impl::Power Powering-on npb:12
+    Note over umm_UmmBase: ASSERT: umm::UmmBase Performed Power-On for （ type = npb, slot = 12, slice = 255 ）
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm Succeeded to perform the Extended-GA setting
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm Succeeded to perform the Extended-GA setting
+
+    %% Thread: 472590
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm （UNLIKELY AT ALL） On UMM np4 powering on thanks to mismatch_found
+    Note over device_control_impl_Reset: ASSERT: device::control_impl::Reset Release-From-Reset npb:4
+    Note over device_control_impl_Power: ASSERT: device::control_impl::Power Powering-on npb:4
+    Note over umm_UmmBase: ASSERT: umm::UmmBase Performed Power-On for （ type = npb, slot = 4, slice = 255 ）
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm Succeeded to perform the Extended-GA setting
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm Succeeded to perform the Extended-GA setting
+    Note over environment_InhalePerfmon: ASSERT: environment::InhalePerfmon Reset Environment Inhale counters
+    Note over environment_InhalePerfmon: ASSERT: environment::InhalePerfmon Reset Environment Inhale counters
+    Note over environment_InhalePerfmon: ASSERT: environment::InhalePerfmon Reset Environment Inhale counters
+
+    %% Thread: 472588
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm （UNLIKELY AT ALL） On UMM np5 powering on thanks to mismatch_found
+    Note over device_control_impl_Reset: ASSERT: device::control_impl::Reset Release-From-Reset npb:5
+    Note over device_control_impl_Power: ASSERT: device::control_impl::Power Powering-on npb:5
+    Note over umm_UmmBase: ASSERT: umm::UmmBase Performed Power-On for （ type = npb, slot = 5, slice = 255 ）
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm （UNLIKELY AT ALL） On UMM np13 powering on thanks to mismatch_found
+    Note over device_control_impl_Reset: ASSERT: device::control_impl::Reset Release-From-Reset npb:13
+    Note over device_control_impl_Power: ASSERT: device::control_impl::Power Powering-on npb:13
+    Note over umm_UmmBase: ASSERT: umm::UmmBase Performed Power-On for （ type = npb, slot = 13, slice = 255 ）
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm Succeeded to perform the Extended-GA setting
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm Succeeded to perform the Extended-GA setting
+    Note over environment_InhalePerfmon: ASSERT: environment::InhalePerfmon Reset Environment Inhale counters
+
+    %% Thread: 472613
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm （UNLIKELY AT ALL） On UMM np6 powering on thanks to mismatch_found
+    Note over device_control_impl_Reset: ASSERT: device::control_impl::Reset Release-From-Reset npb:6
+    Note over device_control_impl_Power: ASSERT: device::control_impl::Power Powering-on npb:6
+    Note over umm_UmmBase: ASSERT: umm::UmmBase Performed Power-On for （ type = npb, slot = 6, slice = 255 ）
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm （UNLIKELY AT ALL） On UMM np14 powering on thanks to mismatch_found
+    Note over device_control_impl_Reset: ASSERT: device::control_impl::Reset Release-From-Reset npb:14
+    Note over device_control_impl_Power: ASSERT: device::control_impl::Power Powering-on npb:14
+    Note over umm_UmmBase: ASSERT: umm::UmmBase Performed Power-On for （ type = npb, slot = 14, slice = 255 ）
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm Succeeded to perform the Extended-GA setting
+    Note over environment_InhalePerfmon: ASSERT: environment::InhalePerfmon Reset Environment Inhale counters
+
+    %% Thread: 472609
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm （UNLIKELY AT ALL） On UMM np7 powering on thanks to mismatch_found
+    Note over device_control_impl_Reset: ASSERT: device::control_impl::Reset Release-From-Reset npb:7
+    Note over device_control_impl_Power: ASSERT: device::control_impl::Power Powering-on npb:7
+    Note over umm_UmmBase: ASSERT: umm::UmmBase Performed Power-On for （ type = npb, slot = 7, slice = 255 ）
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm Succeeded to perform the Extended-GA setting
+
+    %% Thread: 472608
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm （UNLIKELY AT ALL） On UMM np8 powering on thanks to mismatch_found
+    Note over device_control_impl_Reset: ASSERT: device::control_impl::Reset Release-From-Reset npb:8
+    Note over device_control_impl_Power: ASSERT: device::control_impl::Power Powering-on npb:8
+    Note over umm_UmmBase: ASSERT: umm::UmmBase Performed Power-On for （ type = npb, slot = 8, slice = 255 ）
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm （UNLIKELY AT ALL） On UMM np22 powering on thanks to mismatch_found
+    Note over device_control_impl_Reset: ASSERT: device::control_impl::Reset Release-From-Reset npb:22
+    Note over device_control_impl_Power: ASSERT: device::control_impl::Power Powering-on npb:22
+    Note over umm_UmmBase: ASSERT: umm::UmmBase Performed Power-On for （ type = npb, slot = 22, slice = 255 ）
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm Succeeded to perform the Extended-GA setting
+    Note over environment_InhalePerfmon: ASSERT: environment::InhalePerfmon Reset Environment Inhale counters
+
+    %% Thread: 472594
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm （UNLIKELY AT ALL） On UMM np9 powering on thanks to mismatch_found
+    Note over device_control_impl_Reset: ASSERT: device::control_impl::Reset Release-From-Reset npb:9
+    Note over device_control_impl_Power: ASSERT: device::control_impl::Power Powering-on npb:9
+    Note over umm_UmmBase: ASSERT: umm::UmmBase Performed Power-On for （ type = npb, slot = 9, slice = 255 ）
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm （UNLIKELY AT ALL） On UMM np16 powering on thanks to mismatch_found
+    Note over device_control_impl_Reset: ASSERT: device::control_impl::Reset Release-From-Reset npb:16
+    Note over device_control_impl_Power: ASSERT: device::control_impl::Power Powering-on npb:16
+    Note over umm_UmmBase: ASSERT: umm::UmmBase Performed Power-On for （ type = npb, slot = 16, slice = 255 ）
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm （UNLIKELY AT ALL） On UMM np23 powering on thanks to mismatch_found
+    Note over device_control_impl_Reset: ASSERT: device::control_impl::Reset Release-From-Reset npb:23
+    Note over device_control_impl_Power: ASSERT: device::control_impl::Power Powering-on npb:23
+    Note over umm_UmmBase: ASSERT: umm::UmmBase Performed Power-On for （ type = npb, slot = 23, slice = 255 ）
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm Succeeded to perform the Extended-GA setting
+    Note over environment_InhalePerfmon: ASSERT: environment::InhalePerfmon Reset Environment Inhale counters
+
+    %% Thread: 472611
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm （UNLIKELY AT ALL） On UMM np11 powering on thanks to mismatch_found
+    Note over device_control_impl_Reset: ASSERT: device::control_impl::Reset Release-From-Reset npb:11
+    Note over device_control_impl_Power: ASSERT: device::control_impl::Power Powering-on npb:11
+    Note over umm_UmmBase: ASSERT: umm::UmmBase Performed Power-On for （ type = npb, slot = 11, slice = 255 ）
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm Succeeded to perform the Extended-GA setting
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm Succeeded to perform the Extended-GA setting
+    Note over environment_InhalePerfmon: ASSERT: environment::InhalePerfmon Reset Environment Inhale counters
+
+    %% Thread: 472612
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm （UNLIKELY AT ALL） On UMM np15 powering on thanks to mismatch_found
+    Note over device_control_impl_Reset: ASSERT: device::control_impl::Reset Release-From-Reset npb:15
+    Note over device_control_impl_Power: ASSERT: device::control_impl::Power Powering-on npb:15
+    Note over umm_UmmBase: ASSERT: umm::UmmBase Performed Power-On for （ type = npb, slot = 15, slice = 255 ）
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm （UNLIKELY AT ALL） On UMM np21 powering on thanks to mismatch_found
+    Note over device_control_impl_Reset: ASSERT: device::control_impl::Reset Release-From-Reset npb:21
+    Note over device_control_impl_Power: ASSERT: device::control_impl::Power Powering-on npb:21
+    Note over umm_UmmBase: ASSERT: umm::UmmBase Performed Power-On for （ type = npb, slot = 21, slice = 255 ）
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm Succeeded to perform the Extended-GA setting
+    Note over environment_InhalePerfmon: ASSERT: environment::InhalePerfmon Reset Environment Inhale counters
+
+    %% Thread: 472617
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm （UNLIKELY AT ALL） On UMM np20 powering on thanks to mismatch_found
+    Note over device_control_impl_Reset: ASSERT: device::control_impl::Reset Release-From-Reset npb:20
+    Note over device_control_impl_Power: ASSERT: device::control_impl::Power Powering-on npb:20
+    Note over umm_UmmBase: ASSERT: umm::UmmBase Performed Power-On for （ type = npb, slot = 20, slice = 255 ）
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm Succeeded to perform the Extended-GA setting
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm Succeeded to perform the Extended-GA setting
+
+    %% Thread: 472580
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm Succeeded to perform the Extended-GA setting
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm Succeeded to perform the Extended-GA setting
+
+    %% Thread: 472614
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm Succeeded to perform the Extended-GA setting
+    Note over environment_InhalePerfmon: ASSERT: environment::InhalePerfmon Reset Environment Inhale counters
+
+    %% Thread: 472610
+    Note over apollo_umm_Umm: ASSERT: apollo_umm::Umm Succeeded to perform the Extended-GA setting
+    Note over environment_InhalePerfmon: ASSERT: environment::InhalePerfmon Reset Environment Inhale counters

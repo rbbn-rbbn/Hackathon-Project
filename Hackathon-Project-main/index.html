@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log Visualization</title>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.0/dist/mermaid.min.js"></script>
+    <style>
+        body { font-family: sans-serif; display: flex; flex-direction: column; justify-content: flex-start; align-items: center; height: 100vh; margin: 0; background-color: #f0f0f0; }
+        #controls { padding: 10px; background-color: #e9ecef; width: 100%; box-sizing: border-box; text-align: center; }
+        #search-box { padding: 5px; width: 300px; }
+        #details-panel { height: 15%; width: 98%; background-color: #333; color: #eee; font-family: monospace; white-space: pre; overflow-y: auto; border: 1px solid #ccc; margin-top: 10px; padding: 10px; box-sizing: border-box; }
+        #diagram-container { flex-grow: 1; width: 98%; background-color: white; border: 1px solid #ccc; box-shadow: 0 0 10px rgba(0,0,0,0.1); margin-top: 10px; margin-bottom: 10px; }
+        .faded { opacity: 0.15 !important; }
+    </style>
+</head>
+<body>
+    <div id="controls">
+        <input type="text" id="search-box" placeholder="Filter by PID or TID...">
+    </div>
+    <div id="details-panel">Click on a node in the diagram to see the full log details here.</div>
+    <div id="diagram-container">
+        <div class="mermaid">
+            <!-- Diagram will be loaded here -->
+        </div>
+    </div>
+
+    <script>
+        let eventData = [];
+        const detailsPanel = document.getElementById('details-panel');
+        const diagramContainer = document.querySelector('.mermaid');
+        const searchBox = document.getElementById('search-box');
+
+        async function loadData() {
+            try {
+                const diagramResponse = await fetch('./diagram.txt');
+                const diagramText = await diagramResponse.text();
+                diagramContainer.textContent = diagramText;
+
+                const eventDataResponse = await fetch('./log_map.json');
+                eventData = await eventDataResponse.json();
+                
+                await renderAndAttachEvents();
+            } catch (error) {
+                detailsPanel.textContent = `Error loading data: ${error.message}`;
+            }
+        }
+
+        function getCoreId(nodeId) {
+            const idParts = nodeId.split('-');
+            return idParts.find(part => part.startsWith('E'));
+        }
+
+        function applyFilter() {
+            const searchTerm = searchBox.value.trim();
+            const allDiagramElements = document.querySelectorAll('.node, .edge-path');
+
+            if (!searchTerm) {
+                allDiagramElements.forEach(el => el.classList.remove('faded'));
+                return;
+            }
+
+            const matchingNodeIds = new Set();
+            eventData.forEach(event => {
+                if (event.pid.includes(searchTerm) || event.tid.includes(searchTerm)) {
+                    matchingNodeIds.add(event.id);
+                }
+            });
+
+            document.querySelectorAll('.node').forEach(node => {
+                const coreId = getCoreId(node.id);
+                if (matchingNodeIds.has(coreId)) {
+                    node.classList.remove('faded');
+                } else {
+                    node.classList.add('faded');
+                }
+            });
+            
+            document.querySelectorAll('.edge-path').forEach(edge => {
+                const edgeNodeIds = edge.className.baseVal.split(' ').find(cls => cls.startsWith('L-'));
+                if (edgeNodeIds) {
+                    const [_, startNodeId, endNodeId] = edgeNodeIds.split('-');
+                    if (matchingNodeIds.has(startNodeId) && matchingNodeIds.has(endNodeId)) {
+                        edge.classList.remove('faded');
+                    } else {
+                        edge.classList.add('faded');
+                    }
+                }
+            });
+        }
+
+        function makeNodesClickable() {
+            document.querySelectorAll('.node').forEach(node => {
+                const coreId = getCoreId(node.id);
+                const event = eventData.find(e => e.id === coreId);
+                if (event) {
+                    node.style.cursor = 'pointer';
+                    node.addEventListener('click', () => {
+                        detailsPanel.textContent = JSON.stringify(event, null, 2);
+                    });
+                }
+            });
+        }
+
+        async function renderAndAttachEvents() {
+            try {
+                mermaid.initialize({ startOnLoad: false });
+                await mermaid.run({ nodes: [diagramContainer] });
+                makeNodesClickable();
+                searchBox.addEventListener('input', applyFilter);
+            } catch (error) {
+                detailsPanel.textContent = `Error: ${error.message}`;
+            }
+        }
+
+        loadData();
+    </script>
+</body>
+</html>

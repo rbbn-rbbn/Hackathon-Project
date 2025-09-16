@@ -1,0 +1,143 @@
+Aug 28 07:29:18.496290 rcpd[472474:472826:0:0]: cml::QkdOptionsImplementer > New[0xe48ae928]
+Aug 28 07:29:18.496302 rcpd[472474:472826:0:0]: cml::QkdOptionsImplementer > _SetQkdAttributes[0xe48ae928]
+Aug 28 07:29:18.497113 rcpd[472474:472826:0:0]: cml::QkdOptionsImplementer < _SetQkdAttributes[0xe48ae928]
+Aug 28 07:29:18.517164 rcpd[472474:472826:0:0]: cml::QkdOptionsImplementer < New[0xe48ae928] res: true
+Aug 28 07:29:18.531653 rcpd[472474:472616:1:0]: rcpd::Module              A opbd is blocking resets: Configuring-tm400enbq-m-slice-0
+Aug 28 07:29:18.560820 rcpd[472474:472616:1:0]: rcpd::Module              A opbd is allowing resets
+Aug 28 07:30:11.802009 rcpd[472474:472615:1:0]: environment::InhalePerfmon A Reset Environment Inhale counters
+Aug 28 07:38:07.915108 rcpd[472474:472556:1:0]: apollo_umm::Umm           A (UNLIKELY AT ALL) On UMM np0 powering on thanks to mismatch_found
+Aug 28 07:38:07.915494 rcpd[472474:472556:1:0]: device::control_impl::Reset A Release-From-Reset npb:0
+Aug 28 07:38:07.915513 rcpd[472474:472556:1:0]: device::control_impl::Power A Powering-on npb:0
+Aug 28 07:38:07.915596 rcpd[472474:472556:1:0]: umm::UmmBase              A Performed Power-On for ( type = npb, slot = 0, slice = 255 )
+Aug 28 07:38:07.918012 rcpd[472474:472607:0:0]: apollo_umm::Umm           A (UNLIKELY AT ALL) On UMM np1 powering on thanks to mismatch_found
+Aug 28 07:38:07.918036 rcpd[472474:472607:0:0]: device::control_impl::Reset A Release-From-Reset npb:1
+Aug 28 07:38:07.918040 rcpd[472474:472607:0:0]: device::control_impl::Power A Powering-on npb:1
+Aug 28 07:38:07.918052 rcpd[472474:472607:0:0]: umm::UmmBase              A Performed Power-On for ( type = npb, slot = 1, slice = 255 )
+Aug 28 07:38:07.919848 rcpd[472474:472578:0:0]: apollo_umm::Umm           A (UNLIKELY AT ALL) On UMM np2 powering on thanks to mismatch_found
+Aug 28 07:38:07.919872 rcpd[472474:472578:0:0]: device::control_impl::Reset A Release-From-Reset npb:2
+Aug 28 07:38:07.919876 rcpd[472474:472578:0:0]: device::control_impl::Power A Powering-on npb:2
+Aug 28 07:38:07.919887 rcpd[472474:472578:0:0]: umm::UmmBase              A Performed Power-On for ( type = npb, slot = 2, slice = 255 )
+Aug 28 07:38:07.921215 rcpd[472474:472615:0:0]: apollo_umm::Umm           A (UNLIKELY AT ALL) On UMM np3 powering on thanks to mismatch_found
+Aug 28 07:38:07.921262 rcpd[472474:472615:0:0]: device::control_impl::Reset A Release-From-Reset npb:3
+Aug 28 07:38:07.921267 rcpd[472474:472615:0:0]: device::control_impl::Power A Powering-on npb:3
+Aug 28 07:38:07.921285 rcpd[472474:472615:0:0]: umm::UmmBase              A Performed Power-On for ( type = npb, slot = 3, slice = 255 )
+Aug 28 07:38:07.923207 rcpd[472474:472590:1:0]: apollo_umm::Umm           A (UNLIKELY AT ALL) On UMM np4 powering on thanks to mismatch_found
+Aug 28 07:38:07.923242 rcpd[472474:472590:1:0]: device::control_impl::Reset A Release-From-Reset npb:4
+Aug 28 07:38:07.923249 rcpd[472474:472590:1:0]: device::control_impl::Power A Powering-on npb:4
+Aug 28 07:38:07.923263 rcpd[472474:472590:1:0]: umm::UmmBase              A Performed Power-On for ( type = npb, slot = 4, slice = 255 )
+Aug 28 07:38:07.927441 rcpd[472474:472588:1:0]: apollo_umm::Umm           A (UNLIKELY AT ALL) On UMM np5 powering on thanks to mismatch_found
+Aug 28 07:38:07.927461 rcpd[472474:472588:1:0]: device::control_impl::Reset A Release-From-Reset npb:5
+Aug 28 07:38:07.927466 rcpd[472474:472588:1:0]: device::control_impl::Power A Powering-on npb:5
+Aug 28 07:38:07.927475 rcpd[472474:472588:1:0]: umm::UmmBase              A Performed Power-On for ( type = npb, slot = 5, slice = 255 )
+Aug 28 07:38:07.929484 rcpd[472474:472613:1:0]: apollo_umm::Umm           A (UNLIKELY AT ALL) On UMM np6 powering on thanks to mismatch_found
+Aug 28 07:38:07.929512 rcpd[472474:472613:1:0]: device::control_impl::Reset A Release-From-Reset npb:6
+Aug 28 07:38:07.929515 rcpd[472474:472613:1:0]: device::control_impl::Power A Powering-on npb:6
+Aug 28 07:38:07.929527 rcpd[472474:472613:1:0]: umm::UmmBase              A Performed Power-On for ( type = npb, slot = 6, slice = 255 )
+Aug 28 07:38:07.930620 rcpd[472474:472609:0:0]: apollo_umm::Umm           A (UNLIKELY AT ALL) On UMM np7 powering on thanks to mismatch_found
+Aug 28 07:38:07.930633 rcpd[472474:472609:0:0]: device::control_impl::Reset A Release-From-Reset npb:7
+Aug 28 07:38:07.930636 rcpd[472474:472609:0:0]: device::control_impl::Power A Powering-on npb:7
+Aug 28 07:38:07.930642 rcpd[472474:472609:0:0]: umm::UmmBase              A Performed Power-On for ( type = npb, slot = 7, slice = 255 )
+Aug 28 07:38:07.932187 rcpd[472474:472608:0:0]: apollo_umm::Umm           A (UNLIKELY AT ALL) On UMM np8 powering on thanks to mismatch_found
+Aug 28 07:38:07.932223 rcpd[472474:472608:0:0]: device::control_impl::Reset A Release-From-Reset npb:8
+Aug 28 07:38:07.932225 rcpd[472474:472608:0:0]: device::control_impl::Power A Powering-on npb:8
+Aug 28 07:38:07.932233 rcpd[472474:472608:0:0]: umm::UmmBase              A Performed Power-On for ( type = npb, slot = 8, slice = 255 )
+Aug 28 07:38:07.933314 rcpd[472474:472594:1:0]: apollo_umm::Umm           A (UNLIKELY AT ALL) On UMM np9 powering on thanks to mismatch_found
+Aug 28 07:38:07.933328 rcpd[472474:472594:1:0]: device::control_impl::Reset A Release-From-Reset npb:9
+Aug 28 07:38:07.933330 rcpd[472474:472594:1:0]: device::control_impl::Power A Powering-on npb:9
+Aug 28 07:38:07.933337 rcpd[472474:472594:1:0]: umm::UmmBase              A Performed Power-On for ( type = npb, slot = 9, slice = 255 )
+Aug 28 07:38:07.934492 rcpd[472474:472556:1:0]: apollo_umm::Umm           A (UNLIKELY AT ALL) On UMM np10 powering on thanks to mismatch_found
+Aug 28 07:38:07.934507 rcpd[472474:472556:1:0]: device::control_impl::Reset A Release-From-Reset npb:10
+Aug 28 07:38:07.934509 rcpd[472474:472556:1:0]: device::control_impl::Power A Powering-on npb:10
+Aug 28 07:38:07.934515 rcpd[472474:472556:1:0]: umm::UmmBase              A Performed Power-On for ( type = npb, slot = 10, slice = 255 )
+Aug 28 07:38:07.936923 rcpd[472474:472611:0:0]: apollo_umm::Umm           A (UNLIKELY AT ALL) On UMM np11 powering on thanks to mismatch_found
+Aug 28 07:38:07.936940 rcpd[472474:472611:0:0]: device::control_impl::Reset A Release-From-Reset npb:11
+Aug 28 07:38:07.936943 rcpd[472474:472611:0:0]: device::control_impl::Power A Powering-on npb:11
+Aug 28 07:38:07.936949 rcpd[472474:472611:0:0]: umm::UmmBase              A Performed Power-On for ( type = npb, slot = 11, slice = 255 )
+Aug 28 07:38:07.939211 rcpd[472474:472578:0:0]: apollo_umm::Umm           A (UNLIKELY AT ALL) On UMM np12 powering on thanks to mismatch_found
+Aug 28 07:38:07.939228 rcpd[472474:472578:0:0]: device::control_impl::Reset A Release-From-Reset npb:12
+Aug 28 07:38:07.939238 rcpd[472474:472578:0:0]: device::control_impl::Power A Powering-on npb:12
+Aug 28 07:38:07.939247 rcpd[472474:472578:0:0]: umm::UmmBase              A Performed Power-On for ( type = npb, slot = 12, slice = 255 )
+Aug 28 07:38:07.941337 rcpd[472474:472588:1:0]: apollo_umm::Umm           A (UNLIKELY AT ALL) On UMM np13 powering on thanks to mismatch_found
+Aug 28 07:38:07.941353 rcpd[472474:472588:1:0]: device::control_impl::Reset A Release-From-Reset npb:13
+Aug 28 07:38:07.941355 rcpd[472474:472588:1:0]: device::control_impl::Power A Powering-on npb:13
+Aug 28 07:38:07.941362 rcpd[472474:472588:1:0]: umm::UmmBase              A Performed Power-On for ( type = npb, slot = 13, slice = 255 )
+Aug 28 07:38:07.942951 rcpd[472474:472613:1:0]: apollo_umm::Umm           A (UNLIKELY AT ALL) On UMM np14 powering on thanks to mismatch_found
+Aug 28 07:38:07.942967 rcpd[472474:472613:1:0]: device::control_impl::Reset A Release-From-Reset npb:14
+Aug 28 07:38:07.942970 rcpd[472474:472613:1:0]: device::control_impl::Power A Powering-on npb:14
+Aug 28 07:38:07.942993 rcpd[472474:472613:1:0]: umm::UmmBase              A Performed Power-On for ( type = npb, slot = 14, slice = 255 )
+Aug 28 07:38:07.945240 rcpd[472474:472612:1:0]: apollo_umm::Umm           A (UNLIKELY AT ALL) On UMM np15 powering on thanks to mismatch_found
+Aug 28 07:38:07.945251 rcpd[472474:472612:1:0]: device::control_impl::Reset A Release-From-Reset npb:15
+Aug 28 07:38:07.945254 rcpd[472474:472612:1:0]: device::control_impl::Power A Powering-on npb:15
+Aug 28 07:38:07.945259 rcpd[472474:472612:1:0]: umm::UmmBase              A Performed Power-On for ( type = npb, slot = 15, slice = 255 )
+Aug 28 07:38:07.947229 rcpd[472474:472594:1:0]: apollo_umm::Umm           A (UNLIKELY AT ALL) On UMM np16 powering on thanks to mismatch_found
+Aug 28 07:38:07.947243 rcpd[472474:472594:1:0]: device::control_impl::Reset A Release-From-Reset npb:16
+Aug 28 07:38:07.947245 rcpd[472474:472594:1:0]: device::control_impl::Power A Powering-on npb:16
+Aug 28 07:38:07.947251 rcpd[472474:472594:1:0]: umm::UmmBase              A Performed Power-On for ( type = npb, slot = 16, slice = 255 )
+Aug 28 07:38:07.949664 rcpd[472474:472556:1:0]: apollo_umm::Umm           A (UNLIKELY AT ALL) On UMM np17 powering on thanks to mismatch_found
+Aug 28 07:38:07.949695 rcpd[472474:472556:1:0]: device::control_impl::Reset A Release-From-Reset npb:17
+Aug 28 07:38:07.949697 rcpd[472474:472556:1:0]: device::control_impl::Power A Powering-on npb:17
+Aug 28 07:38:07.949705 rcpd[472474:472556:1:0]: umm::UmmBase              A Performed Power-On for ( type = npb, slot = 17, slice = 255 )
+Aug 28 07:38:07.952033 rcpd[472474:472607:0:0]: apollo_umm::Umm           A (UNLIKELY AT ALL) On UMM np18 powering on thanks to mismatch_found
+Aug 28 07:38:07.952050 rcpd[472474:472607:0:0]: device::control_impl::Reset A Release-From-Reset npb:18
+Aug 28 07:38:07.952053 rcpd[472474:472607:0:0]: device::control_impl::Power A Powering-on npb:18
+Aug 28 07:38:07.952060 rcpd[472474:472607:0:0]: umm::UmmBase              A Performed Power-On for ( type = npb, slot = 18, slice = 255 )
+Aug 28 07:38:07.954751 rcpd[472474:472615:0:0]: apollo_umm::Umm           A (UNLIKELY AT ALL) On UMM np19 powering on thanks to mismatch_found
+Aug 28 07:38:07.954768 rcpd[472474:472615:0:0]: device::control_impl::Reset A Release-From-Reset npb:19
+Aug 28 07:38:07.954770 rcpd[472474:472615:0:0]: device::control_impl::Power A Powering-on npb:19
+Aug 28 07:38:07.954777 rcpd[472474:472615:0:0]: umm::UmmBase              A Performed Power-On for ( type = npb, slot = 19, slice = 255 )
+Aug 28 07:38:07.957286 rcpd[472474:472617:1:0]: apollo_umm::Umm           A (UNLIKELY AT ALL) On UMM np20 powering on thanks to mismatch_found
+Aug 28 07:38:07.957305 rcpd[472474:472617:1:0]: device::control_impl::Reset A Release-From-Reset npb:20
+Aug 28 07:38:07.957308 rcpd[472474:472617:1:0]: device::control_impl::Power A Powering-on npb:20
+Aug 28 07:38:07.957316 rcpd[472474:472617:1:0]: umm::UmmBase              A Performed Power-On for ( type = npb, slot = 20, slice = 255 )
+Aug 28 07:38:07.969671 rcpd[472474:472612:1:0]: apollo_umm::Umm           A (UNLIKELY AT ALL) On UMM np21 powering on thanks to mismatch_found
+Aug 28 07:38:07.969685 rcpd[472474:472612:1:0]: device::control_impl::Reset A Release-From-Reset npb:21
+Aug 28 07:38:07.969687 rcpd[472474:472612:1:0]: device::control_impl::Power A Powering-on npb:21
+Aug 28 07:38:07.969693 rcpd[472474:472612:1:0]: umm::UmmBase              A Performed Power-On for ( type = npb, slot = 21, slice = 255 )
+Aug 28 07:38:07.973619 rcpd[472474:472608:0:0]: apollo_umm::Umm           A (UNLIKELY AT ALL) On UMM np22 powering on thanks to mismatch_found
+Aug 28 07:38:07.973643 rcpd[472474:472608:0:0]: device::control_impl::Reset A Release-From-Reset npb:22
+Aug 28 07:38:07.973645 rcpd[472474:472608:0:0]: device::control_impl::Power A Powering-on npb:22
+Aug 28 07:38:07.973653 rcpd[472474:472608:0:0]: umm::UmmBase              A Performed Power-On for ( type = npb, slot = 22, slice = 255 )
+Aug 28 07:38:07.977215 rcpd[472474:472594:1:0]: apollo_umm::Umm           A (UNLIKELY AT ALL) On UMM np23 powering on thanks to mismatch_found
+Aug 28 07:38:07.977235 rcpd[472474:472594:1:0]: device::control_impl::Reset A Release-From-Reset npb:23
+Aug 28 07:38:07.977237 rcpd[472474:472594:1:0]: device::control_impl::Power A Powering-on npb:23
+Aug 28 07:38:07.977246 rcpd[472474:472594:1:0]: umm::UmmBase              A Performed Power-On for ( type = npb, slot = 23, slice = 255 )
+Aug 28 07:38:10.915822 rcpd[472474:472611:0:0]: apollo_umm::Umm           A Succeeded to perform the Extended-GA setting
+Aug 28 07:38:10.918196 rcpd[472474:472580:1:0]: apollo_umm::Umm           A Succeeded to perform the Extended-GA setting
+Aug 28 07:38:10.920076 rcpd[472474:472578:0:0]: apollo_umm::Umm           A Succeeded to perform the Extended-GA setting
+Aug 28 07:38:10.921506 rcpd[472474:472615:0:0]: apollo_umm::Umm           A Succeeded to perform the Extended-GA setting
+Aug 28 07:38:10.923453 rcpd[472474:472556:0:0]: apollo_umm::Umm           A Succeeded to perform the Extended-GA setting
+Aug 28 07:38:10.927663 rcpd[472474:472590:0:0]: apollo_umm::Umm           A Succeeded to perform the Extended-GA setting
+Aug 28 07:38:10.929703 rcpd[472474:472588:1:0]: apollo_umm::Umm           A Succeeded to perform the Extended-GA setting
+Aug 28 07:38:10.930774 rcpd[472474:472617:1:0]: apollo_umm::Umm           A Succeeded to perform the Extended-GA setting
+Aug 28 07:38:10.932397 rcpd[472474:472614:0:0]: apollo_umm::Umm           A Succeeded to perform the Extended-GA setting
+Aug 28 07:38:10.933466 rcpd[472474:472613:1:0]: apollo_umm::Umm           A Succeeded to perform the Extended-GA setting
+Aug 28 07:38:10.934640 rcpd[472474:472610:1:0]: apollo_umm::Umm           A Succeeded to perform the Extended-GA setting
+Aug 28 07:38:10.937126 rcpd[472474:472612:1:0]: apollo_umm::Umm           A Succeeded to perform the Extended-GA setting
+Aug 28 07:38:10.939448 rcpd[472474:472608:0:0]: apollo_umm::Umm           A Succeeded to perform the Extended-GA setting
+Aug 28 07:38:10.941497 rcpd[472474:472594:1:0]: apollo_umm::Umm           A Succeeded to perform the Extended-GA setting
+Aug 28 07:38:10.943160 rcpd[472474:472609:1:0]: apollo_umm::Umm           A Succeeded to perform the Extended-GA setting
+Aug 28 07:38:10.945457 rcpd[472474:472611:0:0]: apollo_umm::Umm           A Succeeded to perform the Extended-GA setting
+Aug 28 07:38:10.947390 rcpd[472474:472580:1:0]: apollo_umm::Umm           A Succeeded to perform the Extended-GA setting
+Aug 28 07:38:10.949888 rcpd[472474:472607:0:0]: apollo_umm::Umm           A Succeeded to perform the Extended-GA setting
+Aug 28 07:38:10.952230 rcpd[472474:472578:0:0]: apollo_umm::Umm           A Succeeded to perform the Extended-GA setting
+Aug 28 07:38:10.954949 rcpd[472474:472615:0:0]: apollo_umm::Umm           A Succeeded to perform the Extended-GA setting
+Aug 28 07:38:10.957480 rcpd[472474:472556:0:0]: apollo_umm::Umm           A Succeeded to perform the Extended-GA setting
+Aug 28 07:38:10.969874 rcpd[472474:472590:0:0]: apollo_umm::Umm           A Succeeded to perform the Extended-GA setting
+Aug 28 07:38:10.973840 rcpd[472474:472588:1:0]: apollo_umm::Umm           A Succeeded to perform the Extended-GA setting
+Aug 28 07:38:10.977429 rcpd[472474:472617:1:0]: apollo_umm::Umm           A Succeeded to perform the Extended-GA setting
+Aug 28 07:45:11.807253 rcpd[472474:472613:0:0]: environment::InhalePerfmon A Reset Environment Inhale counters
+Aug 28 08:00:11.814640 rcpd[472474:472607:1:0]: environment::InhalePerfmon A Reset Environment Inhale counters
+Aug 28 08:15:11.818634 rcpd[472474:472615:0:0]: environment::InhalePerfmon A Reset Environment Inhale counters
+Aug 28 08:30:11.824966 rcpd[472474:472615:0:0]: environment::InhalePerfmon A Reset Environment Inhale counters
+Aug 28 08:45:11.832877 rcpd[472474:472594:1:0]: environment::InhalePerfmon A Reset Environment Inhale counters
+Aug 28 09:00:11.838985 rcpd[472474:472610:1:0]: environment::InhalePerfmon A Reset Environment Inhale counters
+Aug 28 09:15:11.841697 rcpd[472474:472607:1:0]: environment::InhalePerfmon A Reset Environment Inhale counters
+Aug 28 09:30:11.847930 rcpd[472474:472612:0:0]: environment::InhalePerfmon A Reset Environment Inhale counters
+Aug 28 09:45:11.854531 rcpd[472474:472590:1:0]: environment::InhalePerfmon A Reset Environment Inhale counters
+Aug 28 10:00:11.860331 rcpd[472474:472614:1:0]: environment::InhalePerfmon A Reset Environment Inhale counters
+Aug 28 10:15:11.866325 rcpd[472474:472590:0:0]: environment::InhalePerfmon A Reset Environment Inhale counters
+Aug 28 10:30:11.872604 rcpd[472474:472608:1:0]: environment::InhalePerfmon A Reset Environment Inhale counters
+Aug 28 10:45:11.878914 rcpd[472474:472588:0:0]: environment::InhalePerfmon A Reset Environment Inhale counters
+Aug 28 11:00:11.886793 rcpd[472474:472611:0:0]: environment::InhalePerfmon A Reset Environment Inhale counters
+Aug 28 11:15:11.893455 rcpd[472474:472590:1:0]: environment::InhalePerfmon A Reset Environment Inhale counters
+Aug 28 11:30:11.899996 rcpd[472474:472607:1:0]: environment::InhalePerfmon A Reset Environment Inhale counters
